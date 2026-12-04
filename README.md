@@ -100,4 +100,4 @@ A desktop application for managing a supplements store, built with Python, custo
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/ziad-mohamed-759a73240)
+[LinkedIn](https://www.linkedin.com/in/ziad-mohamed-759a73240) | [Email](mailto:mziad4467@gmail.com)
