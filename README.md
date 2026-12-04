@@ -35,8 +35,6 @@ I am a Computer and Control Systems Engineering graduate (class of 2025) focused
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
-![MobSF](https://img.shields.io/badge/MobSF-2E8B57?style=for-the-badge)
-![Frida](https://img.shields.io/badge/Frida-FFB000?style=for-the-badge&logoColor=black)
 ![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge)
 ![ISTQB CTFL](https://img.shields.io/badge/ISTQB_CTFL-in_progress-orange?style=for-the-badge)
 
@@ -68,7 +66,7 @@ A desktop application for managing a supplements store, built with Python, custo
 
 ## Security testing work
 
-- [Mobile application penetration testing report](https://github.com/zeyad-mohamedd/Graduation-project-at-DEPI-24): DEPI graduation project. Findings and recommendations aligned with OWASP, using MobSF, Burp Suite and Frida.
+- [DEPI web application penetration testing presentation](https://canva.link/gwzv4mudkceqabw): DEPI project presentation on web application penetration testing, aligned with OWASP, using Burp Suite.
 - [Nmap Installation Guide](https://github.com/zeyad-mohamedd/Nmap-Installation-Guide): step-by-step setup on Kali Linux, Windows and macOS.
 
 ## Achievements and certifications
