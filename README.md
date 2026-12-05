@@ -18,16 +18,6 @@ I am a Computer and Control Systems Engineering graduate (class of 2025) focused
 - In progress: ISTQB Foundation Level (CTFL). Studying, not yet certified.
 - Location: Cairo, Egypt
 
-## Projects
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/9866896f-7cb8-41e6-9431-7a413fdc7d09" alt="Network, Security and Testing - my part of the ADAS graduation project" width="100%" />
-</p>
-
-### [ADAS Graduation Project](https://github.com/mazen-alasas/ADAS-Graduation-Project) - my section: Network, Security and Testing
-
-Team graduation project on AI, IoT and V2V communication for road safety. My part covers the IoT/V2V networking, message security (AES-128-CTR, HMAC-SHA256), mesh relay and congestion control, the Firebase link, and the testing for it.
-
 ## Skills
 
 **Languages**
