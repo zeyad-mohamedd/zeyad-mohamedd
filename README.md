@@ -14,9 +14,9 @@
 
 I am a Computer and Control Systems Engineering graduate (class of 2025) focused on software testing and quality assurance. I am looking for a mentorship-driven QA role where I can grow into test automation.
 
-- Certification: DEPI Web Application Penetration Testing (completed)
-- In progress: ISTQB Foundation Level (CTFL). Studying, not yet certified.
-- Location: Cairo, Egypt
+🎓 Certification: DEPI Web Application Penetration Testing (completed)  
+⏳ In progress: ISTQB Foundation Level (CTFL). Studying, not yet certified.  
+📍 Location: Cairo, Egypt  
 
 ## 🛠️ Skills
 
@@ -66,37 +66,37 @@ A desktop application for managing a supplements store, built with Python, custo
 
 ## 🔐 Security testing work
 
-- [DEPI web application penetration testing presentation](https://canva.link/gwzv4mudkceqabw): DEPI project presentation on web application penetration testing, aligned with OWASP, using Burp Suite.
-- [Nmap Installation Guide](https://github.com/zeyad-mohamedd/Nmap-Installation-Guide): step-by-step setup on Kali Linux, Windows and macOS.
+🛡️ [DEPI web application penetration testing presentation](https://canva.link/gwzv4mudkceqabw): DEPI project presentation on web application penetration testing, aligned with OWASP, using Burp Suite.  
+🛡️ [Nmap Installation Guide](https://github.com/zeyad-mohamedd/Nmap-Installation-Guide): step-by-step setup on Kali Linux, Windows and macOS.  
 
 ## 🏆 Achievements and certifications
 
 **Competitive programming**
 
-- ICPC ECPC 2025: 24th place
-- ICPC ECPC 2023: Honorable Mention
-- ICPC ECPC 2022: Honorable Mention
-- ICPC ACPC Kickoff 2025: Honorable Mention
+🏅 ICPC ECPC 2025: 24th place  
+🏅 ICPC ECPC 2023: Honorable Mention  
+🏅 ICPC ECPC 2022: Honorable Mention  
+🏅 ICPC ACPC Kickoff 2025: Honorable Mention  
 
 **Hackathons and competitions**
 
-- IEEE ICSIT 2023: 3rd place
-- Orange Digital Center Software Engineering Hackathon: 3rd place
-- NASA Space Apps: Galactic Problem Solver
-- NASA Space Apps Cairo: Appreciation
+🏆 IEEE ICSIT 2023: 3rd place  
+🏆 Orange Digital Center Software Engineering Hackathon: 3rd place  
+🏆 NASA Space Apps: Galactic Problem Solver  
+🏆 NASA Space Apps Cairo: Appreciation  
 
 **Courses and training**
 
-- DEPI Web Application Penetration Testing (MCIT)
-- InnovEgypt (ITIDA): 45 hours
-- MaharaTech: Cybersecurity for Beginners
-- Creativa: Effective Communication
-- NANSC summer training: attendance
+🎓 DEPI Web Application Penetration Testing (MCIT)  
+🎓 InnovEgypt (ITIDA): 45 hours  
+🎓 MaharaTech: Cybersecurity for Beginners  
+🎓 Creativa: Effective Communication  
+🎓 NANSC summer training: attendance  
 
 **Recognition**
 
-- MET Labor Market: Appreciation, October 2023
-- MET AICOMM23: Appreciation, April 2023
+🌟 MET Labor Market: Appreciation, October 2023  
+🌟 MET AICOMM23: Appreciation, April 2023  
 
 ## 📫 Contact
 
