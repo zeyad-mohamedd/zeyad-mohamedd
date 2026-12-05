@@ -71,21 +71,21 @@ A desktop application for managing a supplements store, built with Python, custo
 
 ## 🏆 Achievements and certifications
 
-**Competitive programming**
+**💻 Competitive programming**
 
 ★ ICPC ECPC 2025: 24th place  
 ★ ICPC ECPC 2023: Honorable Mention  
 ★ ICPC ECPC 2022: Honorable Mention  
 ★ ICPC ACPC Kickoff 2025: Honorable Mention  
 
-**Hackathons and competitions**
+**🚀 Hackathons and competitions**
 
 ★ IEEE ICSIT 2023: 3rd place  
 ★ Orange Digital Center Software Engineering Hackathon: 3rd place  
 ★ NASA Space Apps: Galactic Problem Solver  
 ★ NASA Space Apps Cairo: Appreciation  
 
-**Courses and training**
+**📚 Courses and training**
 
 ★ DEPI Web Application Penetration Testing (MCIT)  
 ★ InnovEgypt (ITIDA): 45 hours  
@@ -93,7 +93,7 @@ A desktop application for managing a supplements store, built with Python, custo
 ★ Creativa: Effective Communication  
 ★ NANSC summer training: attendance  
 
-**Recognition**
+**🏅 Recognition**
 
 ★ MET Labor Market: Appreciation, October 2023  
 ★ MET AICOMM23: Appreciation, April 2023  
