@@ -73,30 +73,30 @@ A desktop application for managing a supplements store, built with Python, custo
 
 **Competitive programming**
 
-• ICPC ECPC 2025: 24th place  
-• ICPC ECPC 2023: Honorable Mention  
-• ICPC ECPC 2022: Honorable Mention  
-• ICPC ACPC Kickoff 2025: Honorable Mention  
+★ ICPC ECPC 2025: 24th place  
+★ ICPC ECPC 2023: Honorable Mention  
+★ ICPC ECPC 2022: Honorable Mention  
+★ ICPC ACPC Kickoff 2025: Honorable Mention  
 
 **Hackathons and competitions**
 
-• IEEE ICSIT 2023: 3rd place  
-• Orange Digital Center Software Engineering Hackathon: 3rd place  
-• NASA Space Apps: Galactic Problem Solver  
-• NASA Space Apps Cairo: Appreciation  
+★ IEEE ICSIT 2023: 3rd place  
+★ Orange Digital Center Software Engineering Hackathon: 3rd place  
+★ NASA Space Apps: Galactic Problem Solver  
+★ NASA Space Apps Cairo: Appreciation  
 
 **Courses and training**
 
-• DEPI Web Application Penetration Testing (MCIT)  
-• InnovEgypt (ITIDA): 45 hours  
-• MaharaTech: Cybersecurity for Beginners  
-• Creativa: Effective Communication  
-• NANSC summer training: attendance  
+★ DEPI Web Application Penetration Testing (MCIT)  
+★ InnovEgypt (ITIDA): 45 hours  
+★ MaharaTech: Cybersecurity for Beginners  
+★ Creativa: Effective Communication  
+★ NANSC summer training: attendance  
 
 **Recognition**
 
-• MET Labor Market: Appreciation, October 2023  
-• MET AICOMM23: Appreciation, April 2023  
+★ MET Labor Market: Appreciation, October 2023  
+★ MET AICOMM23: Appreciation, April 2023  
 
 ## 📫 Contact
 
