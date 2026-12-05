@@ -10,7 +10,7 @@
 
 </div>
 
-## About me
+## 👋 About me
 
 I am a Computer and Control Systems Engineering graduate (class of 2025) focused on software testing and quality assurance. I am looking for a mentorship-driven QA role where I can grow into test automation.
 
@@ -18,7 +18,7 @@ I am a Computer and Control Systems Engineering graduate (class of 2025) focused
 - In progress: ISTQB Foundation Level (CTFL). Studying, not yet certified.
 - Location: Cairo, Egypt
 
-## Skills
+## 🛠️ Skills
 
 **Languages**
 
@@ -48,7 +48,7 @@ I am a Computer and Control Systems Engineering graduate (class of 2025) focused
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
 
-## GitHub activity
+## 📊 GitHub activity
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zeyad-mohamedd&theme=tokyonight" alt="GitHub profile summary" />
@@ -58,18 +58,18 @@ I am a Computer and Control Systems Engineering graduate (class of 2025) focused
   <img src="https://streak-stats.demolab.com?user=zeyad-mohamedd&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-## Featured project
+## 🚀 Featured project
 
 ### [Supplements Store Management System](https://github.com/zeyad-mohamedd/supplements-store-management-system)
 
 A desktop application for managing a supplements store, built with Python, customtkinter and SQLite. It has admin and employee roles and a light and dark theme. The repository includes a demo GIF, screenshots and an ERD in its README.
 
-## Security testing work
+## 🔐 Security testing work
 
 - [DEPI web application penetration testing presentation](https://canva.link/gwzv4mudkceqabw): DEPI project presentation on web application penetration testing, aligned with OWASP, using Burp Suite.
 - [Nmap Installation Guide](https://github.com/zeyad-mohamedd/Nmap-Installation-Guide): step-by-step setup on Kali Linux, Windows and macOS.
 
-## Achievements and certifications
+## 🏆 Achievements and certifications
 
 **Competitive programming**
 
@@ -98,6 +98,6 @@ A desktop application for managing a supplements store, built with Python, custo
 - MET Labor Market: Appreciation, October 2023
 - MET AICOMM23: Appreciation, April 2023
 
-## Contact
+## 📫 Contact
 
 [LinkedIn](https://www.linkedin.com/in/ziad-mohamed-759a73240) | [Email](mailto:mziad4467@gmail.com)
