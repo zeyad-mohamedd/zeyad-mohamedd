@@ -73,7 +73,7 @@ A desktop application for managing a supplements store, built with Python, custo
 
 **💻 Competitive programming**
 
-◆ 2️⃣4️⃣ place - ICPC ECPC 2025  
+◆ ICPC ECPC 2025: 24<sup>th</sup> place  
 🎖️ ICPC ECPC 2023: Honorable Mention  
 🎖️ ICPC ECPC 2022: Honorable Mention  
 🎖️ ICPC ACPC Kickoff 2025: Honorable Mention  
