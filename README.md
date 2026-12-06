@@ -74,14 +74,14 @@ A desktop application for managing a supplements store, built with Python, custo
 **💻 Competitive programming**
 
 ◆ 2️⃣4️⃣ place - ICPC ECPC 2025  
-◆ 🎖️ ICPC ECPC 2023: Honorable Mention  
-◆ 🎖️ ICPC ECPC 2022: Honorable Mention  
-◆ 🎖️ ICPC ACPC Kickoff 2025: Honorable Mention  
+🎖️ ICPC ECPC 2023: Honorable Mention  
+🎖️ ICPC ECPC 2022: Honorable Mention  
+🎖️ ICPC ACPC Kickoff 2025: Honorable Mention  
 
 **🚀 Hackathons and competitions**
 
-▲ 🥉 IEEE ICSIT 2023: 3<sup>rd</sup> place  
-▲ 🥉 Orange Digital Center Software Engineering Hackathon: 3<sup>rd</sup> place  
+🥉 IEEE ICSIT 2023: 3<sup>rd</sup> place  
+🥉 Orange Digital Center Software Engineering Hackathon: 3<sup>rd</sup> place  
 ▲ NASA Space Apps: Galactic Problem Solver  
 ▲ NASA Space Apps Cairo: Appreciation  
 
